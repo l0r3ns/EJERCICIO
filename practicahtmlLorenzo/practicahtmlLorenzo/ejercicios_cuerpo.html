@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- EJERCICIO 2: la primera línea de este archivo es el DOCTYPE de HTML5 -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Relación de ejercicios UD2 - Cuerpo del documento</title>
+</head>
+<body>
+
+<h1>Ejercicio 1</h1>
+<!-- Cursiva: etiqueta <i>, como en la unidad -->
+<p><i>Este texto está en cursiva</i></p>
+
+<h1>Ejercicio 2</h1>
+<!-- DOCTYPE de HTML5. Es la primera línea de este archivo; aquí se muestra escapada -->
+<p>&lt;!DOCTYPE html&gt;</p>
+
+<h1>Ejercicio 3</h1>
+<!-- Etiquetas bien anidadas: se cierra primero la que se abrió después.
+     «HTML» queda en negrita + cursiva; « estructura» solo en cursiva -->
+<p>El <strong>lenguaje <em>HTML</em></strong><em> estructura</em> el contenido.</p>
+
+<h1>Ejercicio 4</h1>
+<!-- <br /> es una etiqueta vacía: no lleva cierre -->
+<p>Línea 1<br />Línea 2</p>
+
+<h1>Ejercicio 5</h1>
+<!-- Valor con espacios => entre comillas -->
+<p title="Texto de ayuda" style="color: blue;">Texto con atributos</p>
+
+<h1>Ejercicio 9</h1>
+<!-- Color por nombre (inglés) y color de fondo hexadecimal -->
+<p style="color: blue;">Texto azul</p>
+<p style="background-color: #BBD2F1;">Esto es un párrafo.</p>
+
+<h1>Ejercicio 10</h1>
+<!-- Salto simple dentro del primer párrafo con <br /> -->
+<p>Primer bloque<br />Línea 1<br />Línea 2</p>
+<p>Segundo bloque</p>
+
+<h1>Ejercicio 11</h1>
+<!-- <pre> conserva espacios y saltos de línea tal cual (el espacio inicial de la 2ª línea está en el código) -->
+<pre>Párrafo 1
+ Párrafo 2</pre>
+
+<h1>Ejercicio 12</h1>
+<!-- Todas las propiedades en un único atributo style, separadas por ; -->
+<p style="color: red; font-family: Arial; font-size: 20px; text-align: center; background-color: #BBD2F1;">Ficha de estilos</p>
+
+<h1>Ejercicio 13</h1>
+<!-- float:left alinea a la izquierda. El div con clear:both solo evita que el contenido siguiente se coloque a su lado -->
+<hr style="float: left; background-color: red; width: 500px; height: 10px;" />
+<div style="clear: both;"></div>
+
+<h1>Ejercicio 14</h1>
+<h1 style="text-align: center;">Título centrado</h1>
+<h2 style="text-align: right;">Apartado</h2>
+
+<h1>Ejercicio 15</h1>
+<!-- strong = importancia (negrita), em = énfasis (cursiva) -->
+<p>La idea <strong>importante</strong> necesita <em>énfasis</em>.</p>
+
+<h1>Ejercicio 16</h1>
+<!-- Entidades: &iquest; ¿  &uacute; ú  &aacute; á  &euro; €  &amp; &  &ntilde; ñ -->
+<p>&iquest;El az&uacute;car cuesta m&aacute;s de 2 &euro; &amp; la &ntilde; est&aacute; en Espa&ntilde;a?</p>
+
+<h1>Ejercicio 18</h1>
+<!-- target="_blank" abre en ventana/pestaña nueva -->
+<p><a href="http://www.google.es" target="_blank">Ir a Google</a></p>
+
+<h1>Ejercicio 19</h1>
+<!-- El enlace contiene un <h1> (HTML5 permite enlaces con contenido de bloque) -->
+<a href="https://www.w3.org"><h1>Portada</h1></a>
+
+<h1>Ejercicio 20</h1>
+<p><a href="#parteB">Ir a la parte B</a></p>
+<p>Parte A del documento</p>
+<!-- Ancla vacía: destino del enlace anterior -->
+<a id="parteB"></a>
+<p>Parte B del documento</p>
+
+<h1>Ejercicio 21</h1>
+<!-- Documento + # + nombre del ancla (tema.html está incluido en el ZIP) -->
+<p><a href="tema.html#parteB">Ir a la parte B del tema</a></p>
+
+<h1>Ejercicio 22</h1>
+<!-- mailto: abre el cliente de correo -->
+<p><a href="mailto:alumno@ies.example">Escribir al alumno</a></p>
+
+<h1>Ejercicio 23</h1>
+<!-- Ruta relativa al directorio de trabajo -->
+<img src="fotos/imagen.jpg" alt="Texto alternativo" />
+
+<h1>Ejercicio 24</h1>
+<!-- Ruta absoluta: imagen alojada en otra web -->
+<img src="http://paginaweb/imagen.jpg" alt="Texto alternativo" />
+
+<h1>Ejercicio 25</h1>
+<!-- 1ª: atributos width/height; 2ª: atributo style -->
+<img src="html5.gif" alt="HTML5 Icon" width="128" height="128" />
+<img src="html5.gif" alt="HTML5 Icon" style="width:128px;height:128px;" />
+
+<h1>Ejercicio 26</h1>
+<h2>Lista de la cafetería</h2>
+<ul style="list-style-type: square;">
+  <li>Café</li>
+  <li>Té</li>
+  <li>Leche</li>
+</ul>
+
+<h1>Ejercicio 27</h1>
+<!-- type="a": letras minúsculas -->
+<ol type="a">
+  <li>Café</li>
+  <li>Té</li>
+  <li>Leche</li>
+</ol>
+
+<h1>Ejercicio 28</h1>
+<!-- type="A": mayúsculas; start="2": empieza en la 2ª letra (B) -->
+<ol type="A" start="2">
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+</ol>
+
+<h1>Ejercicio 29</h1>
+<!-- dl = lista, dt = término, dd = definición -->
+<dl>
+  <dt>HTML</dt>
+  <dd>Lenguaje de marcas para presentar información en la web.</dd>
+  <dt>XHTML</dt>
+  <dd>HTML escrito con las reglas de XML.</dd>
+</dl>
+
+<h1>Ejercicio 30</h1>
+<table style="border: 1px solid black; border-collapse: collapse;">
+  <caption>Horario de mañana</caption>
+  <tr>
+    <th style="border: 1px solid black; padding: 8px; text-align: center;">Lunes</th>
+    <th style="border: 1px solid black; padding: 8px; text-align: center;">Martes</th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid black; padding: 8px;">Lenguajes de marcas</td>
+    <td style="border: 1px solid black; padding: 8px;">Sistemas operativos</td>
+  </tr>
+</table>
+
+<h1>Ejercicio 31</h1>
+<!-- colspan="2": la celda ocupa dos columnas; align="center" en las filas -->
+<table border="1" rules="all" width="40%">
+  <tr align="center">
+    <td colspan="2">Elemento 1</td>
+  </tr>
+  <tr align="center">
+    <td>Elemento 1-A</td>
+    <td>Elemento 1-B</td>
+  </tr>
+</table>
+
+<h1>Ejercicio 32</h1>
+<!-- rowspan="2": la celda 1 ocupa dos filas; la 2ª fila solo lleva la celda 3 -->
+<table border="1" rules="all" width="40%">
+  <tr align="center">
+    <td rowspan="2">1</td>
+    <td>2</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+  </tr>
+</table>
+
+<h1>Ejercicio 33</h1>
+<!-- Formulario vacío: acción, método y codificación -->
+<form action="procesar.php" method="post" enctype="text/plain"></form>
+
+<h1>Ejercicio 34</h1>
+<form action="procesar.php" method="post">
+  <label>Nombre de usuario:</label>
+  <input type="text" name="nombre" required maxlength="40" placeholder="Ana García" /><br />
+  <label>Contraseña:</label>
+  <input type="password" name="clave" /><br />
+</form>
+
+<h1>Ejercicio 35</h1>
+<form action="procesar.php" method="post">
+  <!-- checked = marcada por defecto -->
+  <input type="checkbox" name="futbol" value="futbol" checked /> <label>Fútbol</label> <br />
+  <input type="checkbox" name="baloncesto" value="baloncesto" /> <label>Baloncesto</label> <br />
+  <input type="checkbox" name="tenis" value="tenis" /> <label>Tenis</label> <br />
+</form>
+
+<h1>Ejercicio 36</h1>
+<form action="procesar.php" method="post">
+  <!-- Mismo name="equipo" => solo se puede elegir uno -->
+  <input name="equipo" type="radio" value="Madrid" />
+  <label>Real Madrid</label><br />
+  <input name="equipo" type="radio" value="Barcelona" />
+  <label>F.C. Barcelona</label><br />
+  <input name="equipo" type="radio" value="Valencia" />
+  <label>Valencia C.F.</label><br />
+</form>
+
+<h1>Ejercicio 37</h1>
+<form action="procesar.php" method="post">
+  <label>Elige una provincia</label> <br />
+  <select name="Provincias">
+    <option value="Albacete">Albacete</option>
+    <option value="Alicante">Alicante</option>
+  </select>
+</form>
+
+<h1>Ejercicio 38</h1>
+<form action="procesar.php" method="post">
+  <label>Observaciones</label>
+  <textarea name="descripcion" cols="20" rows="5"></textarea>
+  <!-- type="submit" envía el formulario; type="reset" lo restablece -->
+  <input type="submit" name="BEnviar" value="Enviar" />
+  <input type="reset" name="BRestablecer" value="Restablecer" />
+</form>
+
+<h1>Ejercicio 39</h1>
+<!-- frameborder="0": sin borde; scrolling="auto": barras solo si hacen falta. El texto interior se muestra si el navegador no conoce iframe -->
+<iframe src="pagina_fuente.html" width="290" height="250" frameborder="0" scrolling="auto">Tu navegador no admite iframes</iframe>
+
+</body>
+</html>

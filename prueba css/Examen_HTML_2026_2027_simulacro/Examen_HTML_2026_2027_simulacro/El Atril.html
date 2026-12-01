@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<meta charset="UTF-8" >
+<html lang="es">
+
+<head style=background-color:#FFFDE7;>
+	<title>El Atril</title>
+	<h1 style=text-align:center;>El Atril</h1>
+	<p style=text-align:center;>
+	<a href="#inicio" style="color:blue;text-align:center;"><u>Ir a matricula</u></a>
+	</p>
+	
+	<hr style="float:center;background-color:#6E4530;width:600px;height:5px;">
+	
+</head>
+<body style=background-color:#FFFDE7;>
+	<h2> El aula</h2>
+	<p style=color:#73483B;> El Atril es la escuela municipal de música. Este trimestre preparamos  <strong>El lago de los cisnes</strong> y leemos la guía <i>"El oído absoluto"</i>. ¿Te apuntas?</p>
+	<p>La sede está en:</p>
+	<p></p>
+	<p>El Atril<br>
+	Calle Núñez de Balboa 8<br>
+	28004 Madrid</p>
+	
+	<h2>Secretaria</h2>
+	<pre>Horario de secretaría
+Lunes a viernes   09:30 - 13:30
+		  16:30 - 20:30</pre>
+	
+	<p> Consulta el <a href="https://auditorionacional.inaem.gob.es/es/programacion"target=_blank style="color:blue;text-align:center;"><u>Auditorio Nacional</u></a> o escribe a <a href="https://mail.google.com/"target=_blank style="color:blue;text-align:center;"><u>escuela@elatril.es</u></a>.</p>
+	
+	<a href="https://dramatico.inaem.gob.es/"target=_blank ;><img src="C:\Users\DAW1\Desktop\prueba css\Examen_HTML_2026_2027_simulacro\Examen_HTML_2026_2027_simulacro\imagenes\atril.jpg"></a>
+	
+	<h2>Familias de instrumentos</h2>
+	<ul style="list-style-type: square;">
+		<li>Cuerda <ul style="list-style-type:circle">
+			<li>Violín</li>
+			<li>Cello</li>
+		</ul></li>
+		<li>Viento</li>
+		<li>Percusión</li>
+	</ul>
+	
+	<h2>Niveles del curso</h2>
+	<ol type="A" start="2">
+		<li>Elemental</li>
+		<li>Medio</li>
+		<li>Superior</li>
+	</ol>
+	
+	<h2>Glosario</h2>
+	<dl>
+		<dt>Partitura</dt>
+			<dd>Texto escrito de una obra musical.</dd>
+		<dt>Ensayo</dt>
+			<dd>Sesión de práctica del grupo, previa al concierto</dd>
+	</dl>
+	<br>
+	<br>
+	<a id="inicio"></a>
+
+	<h2>Horario Semanal</h2>
+	<table style="border: 1px solid black; border-collapse: collapse; width:60%;">
+		<caption>Horario semanal</caption>
+		<tr>
+			<th style="border: 1px solid black; padding: 8px; text-align: center;background-color:
+			#C9785F;"><strong>Franja</strong></th>
+			<th style="border: 1px solid black; padding: 8px; text-align: center;background-color:
+			#C9785F;"><strong>Martes</strong></th>
+			<th style="border: 1px solid black; padding: 8px; text-align: center;background-color:
+			#C9785F;"><strong>Jueves</strong></th>
+			<th style="border: 1px solid black; padding: 8px; text-align: center;background-color:
+			#C9785F;"><strong>Sabado</strong></th>
+		</tr>
+		<tr>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">10:00</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;" colspan=3;>Conjunto de cuerda</td>
+		</tr>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">17:00</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">Solfeo</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">Piano</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;" rowspan=2;>Aula 3</td>
+		</tr>
+		<tr>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">19:00</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">Coro</td>
+			<td style="border: 1px solid black; padding: 8px; text-align: center;">Combo</td>
+		</tr>
+	</table>
+	<br>
+	<h2>Alta de usuario</h2>
+	<form name="El Atril" action="procesar.php" method="post" enctype="multipart/form-data">
+		
+		
+		<input type="hidden" name="idCurso" value="C-18">
+
+		<label for="alta-nombre">Nombre:</label><br/>
+		<input type="text" id="alta-nombre" name="nombre" required="required" maxlength="12" size="20" pattern="[A-Za-z ]{4,12}" placeholder="Tu nombre"/><br/>
+
+		<label for="alta-correo">Correo:</label><br/>
+		<input type="text" id="alta-correo" name="Correo" required="required"/><br/>
+
+		<label for="alta-contrasena">Clave del alumno:</label><br/>
+		<input type="password" id="alta-contrasena" name="contraseña" required="required" maxlength="10" title="Maximo 10 caracteres"/><br/>
+		
+		<label>Familias: </label> <br />
+		<input type="checkbox" id ="dep-cuerda" name="cuerda" value=" cuerda" />
+		<label for="dep-cuerda" selected="selected">Cuerda</label> <br />
+		<input type="checkbox"  id ="dep-viento" name="viento" value=" viento"  />
+		<label for="dep-viento">Viento</label> <br />
+		<input type="checkbox"  id ="dep-percusion" name="percusion" value="percusion" />
+		<label for="dep-percusion">Percusion</label> <br /><br/>
+		
+		<label>Turno: </label> <br />
+		<input name="turno" type="radio" value="Mañana" id="turno-manana"/>
+		<label for="turno-manana">Mañana</label><br />
+		<input name="turno" type="radio" value="Tarde" id="turno-tarde"/>
+		<label for="turno-tarde">Tarde</label><br />
+		<input name="turno" type="radio" value="Fin de semana" id="turno-Fin de semana"/>
+		<label for="turno-Fin de semana">Fin de semana</label><br />
+		
+		<label>Sede: </label> <br />
+		<select name=“sede”>
+		<option value=“opcion1”>Opcion1</option>
+		<option value=“opcion2”>Opcion2</option>
+		<option value=“centro” selected="selected">Centro</option>
+		</select><br><br/>
+		
+		<label for "contacto-mensaje">Comentario: </label><br/>
+		<textarea id="contacto-mensaje" name="mensaje" cols="40" rows="6"></textarea><br/>
+
+
+		<input type="submit" name="BEnviar matricula" value="Enviar matricula"/>
+		<input type="reset" name="BRestablecer" value="Restablecer"/>
+	</form>
+</body>
