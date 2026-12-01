@@ -6,12 +6,12 @@ from oficina
 where pais = 'EEUU';
 
 -- 2. Cargo, nombre, apellidos e email del jefe de la empresa
-select puesto, nombre, apellido1, apellido2, email
+select puesto, nombre, concat( apellido1,' ', apellido2) as apellido, email
 from empleado
 where puesto = 'Director General';
 
 -- 3. Nombre, apellidos y cargo de los que no son representantes de ventas
-select nombre, apellido1, apellido2, puesto
+select nombre, concat(apellido1,' ',apellido2), puesto
 from empleado
 where puesto != 'Representante Ventas';
 
